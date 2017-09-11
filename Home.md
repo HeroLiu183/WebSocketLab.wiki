@@ -1,2 +1,5 @@
 # Reference
+## Server Code
 https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_server
+## Client Code
+https://www.tutorialspoint.com/html5/html5_websocket.htm
