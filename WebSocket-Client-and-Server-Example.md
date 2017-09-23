@@ -11,11 +11,11 @@
 #### How
 To establish a WebSocket connection Browser and Server should do following steps(handshake)
 1. Browser sends a Http GET request to upgrade connection, as show in header.
-![Get_Request_To_Server](https://drive.google.com/file/d/0Bzaf81QMbIGjazc4eV9nT014MXc/view?usp=sharing)
+![Get_Request_To_Server](https://4.bp.blogspot.com/-RfpBDEUuY-E/WcYY6UBXxOI/AAAAAAAAA7Q/pThgQB929b8vSAw7hMp-W4f4tN5xpjqiQCLcBGAs/s1600/1.png)
 2. Sever respond Switching Protocols then upgrade connection, from Http to WebSocket.
-![Respones_From_Server](https://drive.google.com/open?id=0Bzaf81QMbIGjS0Z1cGlZcDZtWkE)
+![Respones_From_Server](https://1.bp.blogspot.com/-eWpYKT1SgwU/WcYY6Vfk3uI/AAAAAAAAA7U/hXribrsU7ccrUULxwaa7N4fqGRynJeGEgCLcBGAs/s1600/2.png)
 3. Connection established.
-![Connection_Established](https://drive.google.com/file/d/0Bzaf81QMbIGjRC1BdWN1RDJPZFE/view?usp=sharing)
+![Connection_Established](https://2.bp.blogspot.com/-oDQxZbNtNlU/WcYY6Z9YbuI/AAAAAAAAA7M/EetkiQXxViQnVVpa0bfjsUSpk446EeFTQCLcBGAs/s1600/3.png)
 
 # Reference
 * [Server Code - MDN web doc](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_server)
