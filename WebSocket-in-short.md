@@ -8,8 +8,8 @@
 * A communication protocol base on TCP connection.
 * Carry out full-duplex communication between Browser and Server.
 
-# How the WebSocket Works
-**To establish a WebSocket connection Browser and Server should do following steps(handshake)**
+# How WebSocket establish connection
+**To establish a WebSocket connection Browser and Server should do following handshake(steps)**
 1. **Browser sends a Http GET request to upgrade connection, as show in header.**
 ![Get_Request_To_Server](https://4.bp.blogspot.com/-RfpBDEUuY-E/WcYY6UBXxOI/AAAAAAAAA7Q/pThgQB929b8vSAw7hMp-W4f4tN5xpjqiQCLcBGAs/s1600/1.png)
 2. **Sever respond Switching Protocols then upgrade connection, from Http to WebSocket.**
