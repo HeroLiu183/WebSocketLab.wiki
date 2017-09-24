@@ -1,14 +1,12 @@
 
 # Why WebSocket
-* To connect with server in lower overheads.
-* Need data be more real-time.
 * Create full-duplex connection to Server on Browser.
+* To connect server with  lower overheads.
+* Need data be more real-time.
 
 # What is WebSocket
-* A protocol base on TCP connection.
+* A communication protocol base on TCP connection.
 * Carry out full-duplex communication between Browser and Server.
-
-# Who Use WebSocket
 
 # How the WebSocket Works
 **To establish a WebSocket connection Browser and Server should do following steps(handshake)**
