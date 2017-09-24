@@ -17,8 +17,5 @@
 3. **Connection established.**
 ![Connection_Established](https://2.bp.blogspot.com/-oDQxZbNtNlU/WcYY6Z9YbuI/AAAAAAAAA7M/EetkiQXxViQnVVpa0bfjsUSpk446EeFTQCLcBGAs/s1600/3.png)
 
-# Reference
-* [Server Code - MDN web doc](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_server)
-* [Client Code - tutorialspoint](https://www.tutorialspoint.com/html5/html5_websocket.htm)
-* [Overview - Wikipedia](https://en.wikipedia.org/wiki/WebSocket)
+
 
